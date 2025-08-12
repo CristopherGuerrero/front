@@ -1,0 +1,373 @@
+/* Variables CSS */
+:root {
+    --primary-color: #3897f0;
+    --secondary-color: #fff;
+    --border-color: #dbdbdb;
+    --text-color: #262626;
+    --light-grey: #fafafa;
+    --comment-bg: #f2f2f2;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    margin: 0;
+    background-color: var(--light-grey);
+    color: var(--text-color);
+}
+
+/* Encabezado y Navegación */
+.main-header {
+    background-color: var(--secondary-color);
+    border-bottom: 1px solid var(--border-color);
+    padding: 10px 0;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.navbar {
+    max-width: 935px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 20px;
+}
+
+.logo {
+    font-family: 'Billabong', cursive; /* Si tienes una fuente personalizada */
+    font-size: 28px;
+    color: var(--text-color);
+    margin: 0;
+}
+
+.nav-links {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+}
+
+.nav-links li {
+    margin-left: 20px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: var(--primary-color);
+    font-weight: 600;
+    padding: 5px 0;
+    transition: color 0.2s ease-in-out;
+}
+
+.nav-links a:hover {
+    color: #00376b;
+}
+
+/* Contenedor Principal */
+.container {
+    max-width: 935px;
+    margin: 20px auto;
+    padding: 0 20px;
+}
+
+/* Secciones */
+.hidden-section {
+    display: none;
+}
+
+.active-section {
+    display: block;
+}
+
+h2 {
+    text-align: center;
+    margin-bottom: 25px;
+    color: var(--text-color);
+}
+
+/* Feed de Instagram (Contenedor de Posts) */
+.instagram-feed {
+    display: flex;
+    flex-direction: column;
+    gap: 30px; /* Espacio entre los posts */
+    align-items: center; /* Centra los posts en el feed */
+}
+
+/* Estilos de un solo Post de Instagram */
+.instagram-post {
+    background-color: var(--secondary-color);
+    border: 1px solid var(--border-color);
+    border-radius: 3px;
+    max-width: 600px; /* Ancho típico de un post de Instagram */
+    width: 100%; /* Asegura que ocupe el ancho disponible dentro del max-width */
+    box-shadow: 0 1px 3px rgba(0,0,0,0.12), 0 1px 2px rgba(0,0,0,0.24);
+}
+
+.post-header {
+    display: flex;
+    align-items: center;
+    padding: 14px 16px;
+}
+
+.post-avatar {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    margin-right: 12px;
+    object-fit: cover;
+}
+
+.post-username {
+    font-weight: 600;
+    color: var(--text-color);
+}
+
+.post-image {
+    width: 100%;
+    display: block;
+    background-color: #eee; /* Placeholder color */
+}
+
+.post-content {
+    padding: 10px 16px;
+}
+
+.post-actions {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 8px;
+}
+
+.post-actions .icon {
+    font-size: 24px; /* Simula iconos si no usamos librerías de iconos */
+    margin-right: 10px;
+    cursor: pointer;
+    color: #262626;
+}
+
+.post-likes {
+    font-weight: 600;
+    margin-bottom: 5px;
+}
+
+.post-caption {
+    font-size: 14px;
+    margin-bottom: 5px;
+    word-wrap: break-word; /* Permite que el texto se rompa en líneas */
+}
+
+.post-caption span.username {
+    font-weight: 600;
+    margin-right: 5px;
+}
+
+.post-date {
+    font-size: 10px;
+    color: #8e8e8e;
+    text-transform: uppercase;
+    letter-spacing: .2px;
+}
+
+/* Sección de Comentarios */
+.comments-section {
+    border-top: 1px solid var(--border-color);
+    margin-top: 10px;
+    padding-top: 10px;
+}
+
+.comments-section h4 {
+    margin: 0 0 10px 0;
+    padding: 0 16px;
+    font-size: 14px;
+    color: #8e8e8e;
+}
+
+.comment {
+    display: flex;
+    margin-bottom: 8px;
+    padding: 0 16px;
+}
+
+.comment .comment-username {
+    font-weight: 600;
+    margin-right: 5px;
+}
+
+.comment-text {
+    font-size: 14px;
+    line-height: 1.4;
+    word-wrap: break-word;
+}
+
+.comment-input-area {
+    border-top: 1px solid var(--border-color);
+    padding: 10px 16px;
+    display: flex;
+    align-items: center;
+}
+
+.comment-input-area input {
+    flex-grow: 1;
+    border: none;
+    padding: 8px 0;
+    font-size: 14px;
+    outline: none;
+}
+
+.comment-input-area button {
+    background: none;
+    border: none;
+    color: var(--primary-color);
+    font-weight: 600;
+    cursor: pointer;
+    margin-left: 10px;
+}
+.comment-input-area button:disabled {
+    opacity: 0.5;
+    cursor: default;
+}
+
+
+/* Formulario de Subida */
+.upload-form {
+    background-color: var(--secondary-color);
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    max-width: 500px;
+    margin: 0 auto;
+}
+
+.upload-form input[type="file"],
+.upload-form textarea {
+    width: calc(100% - 20px);
+    padding: 10px;
+    border: 1px solid var(--border-color);
+    border-radius: 4px;
+    font-size: 16px;
+}
+
+.upload-form button {
+    background-color: var(--primary-color);
+    color: var(--secondary-color);
+    padding: 12px 20px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: 600;
+    transition: background-color 0.2s ease-in-out;
+}
+
+.upload-form button:hover {
+    background-color: #00376b;
+}
+
+.image-preview {
+    max-width: 500px;
+    margin: 20px auto;
+    text-align: center;
+}
+
+.image-preview img {
+    max-width: 100%;
+    height: auto;
+    border: 1px dashed var(--border-color);
+    padding: 10px;
+    background-color: #f9f9f9;
+}
+
+
+/* Sección de Perfil */
+.profile-info {
+    text-align: center;
+    background-color: var(--secondary-color);
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    margin-bottom: 30px;
+}
+
+.profile-avatar {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 15px;
+    border: 3px solid var(--primary-color);
+}
+
+.profile-info h3 {
+    margin: 10px 0 5px;
+    font-size: 24px;
+}
+
+.profile-info p {
+    color: #8e8e8e;
+    font-size: 16px;
+}
+
+/* Sección de Análisis */
+.analysis-results {
+    background-color: var(--secondary-color);
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.analysis-results h3 {
+    text-align: center;
+    margin-top: 0;
+    margin-bottom: 20px;
+    font-size: 20px;
+    color: var(--primary-color);
+}
+
+.chart-container {
+    margin-bottom: 40px;
+    background-color: #fafafa;
+    padding: 20px;
+    border-radius: 5px;
+    border: 1px solid var(--border-color);
+}
+
+.suggested-times {
+    list-style: none;
+    padding: 0;
+    text-align: center;
+}
+
+.suggested-times li {
+    background-color: var(--light-grey);
+    border: 1px solid var(--border-color);
+    padding: 10px 15px;
+    margin-bottom: 8px;
+    border-radius: 4px;
+    display: inline-block; /* Para que se vean como etiquetas */
+    margin-right: 10px;
+    font-weight: 600;
+}
+
+/* Responsividad básica */
+@media (max-width: 768px) {
+    .navbar {
+        flex-direction: column;
+    }
+    .nav-links {
+        margin-top: 10px;
+    }
+    .nav-links li {
+        margin: 0 10px;
+    }
+    .container {
+        padding: 0 10px;
+    }
+    .upload-form, .profile-info, .analysis-results, .instagram-post {
+        padding: 20px; /* Ajusta el padding para móviles */
+        margin: 0 auto; /* Centra los elementos */
+    }
+}
